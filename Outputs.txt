@@ -1,0 +1,42 @@
+============================Testing Time Keeping Mode=============================
+Time now 00:01 .
+Time now 00:11 .
+Time now 01:11 .
+Time now 11:11 .
+============================Time is advancing correctly!=============================
+============================Entering Time Set Mode=============================
+Time now 00:00 .
+Time now 10:00 .
+Time now 20:00 .
+Time now 20:00 .
+Time now 21:00 .
+Time now 21:00 .
+Time now 21:10 .
+Time now 21:11 .
+============================Time Setting is working correctly!=============================
+============================Entering Alarm Mode=============================
+Time now 02:21 .
+============================Exiting Alarm Mode=============================
+============================Entering Stopwatch Mode=============================
+Time now 00:29 .
+Set is pressed , stopwatch is running
+after ten minute delay
+Time now 00:29 .
+Mode is pressed while running , split mode
+Time now 02:21 .
+Time now 02:21 .
+Time now 02:21 .
+ Mode is pressed again , exiting split mode
+Time now 02:21 .
+Time now 02:21 .
+Time now 02:21 .
+Set button pressed , stopping stopwatch
+Time now 03:21 .
+Mode and Set are pressed together , resetting stopwatch
+Time now 04:21 .
+Set button pressed , starting stopwatch again
+Time now 04:31 .
+Time now 04:31 .
+Set button pressed , stopping stopwatch
+Time now 04:41 .
+============================Exiting Stopwatch Mode=============================
