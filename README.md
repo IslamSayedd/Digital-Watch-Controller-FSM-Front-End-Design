@@ -183,32 +183,4 @@ The testbench applies directed scenarios and compares DUT outputs against a refe
 
 *Edit this list to reflect your final test plan.*
 
----
 
-## 📊 Simulation Results
-
-*Add waveform screenshots and comments here.*
-
-```markdown
-![Waveform](sim/waveforms/waveform_normal_mode.png)
-```
-
-Suggested sections: normal mode, set time, set alarm, stopwatch (start/stop/split), and the final PASS/FAIL transcript.
-
----
-
-## 👥 Team
-
-| Name | Email | Role |
-|------|-------|------|
-| *Member 1* | *email* | *e.g., FSM design* |
-| *Member 2* | *email* | *e.g., RTL* |
-| *Member 3* | *email* | *e.g., Testbench* |
-
-**Department:** *Your department / university*
-
----
-
-## 📜 License
-
-This project was developed for educational purposes. Add a license (e.g., MIT) if you plan to share it publicly.
